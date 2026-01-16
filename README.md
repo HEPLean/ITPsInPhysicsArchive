@@ -42,5 +42,5 @@ See [here](https://www.isa-afp.org/search/?s=physics) physics projects within Is
 - https://project-archive.inf.ed.ac.uk/ug4/20223079/ug4_proj.pdf
 
 ## HOL Light
-
+- http://cl-informatik.uibk.ac.at/users/cek/docs/15/ckjuusskcdst-cicm15.pdf
 - https://arxiv.org/abs/1403.3039
